@@ -2,6 +2,21 @@
 // The weekly newsletter task adds one entry at the top of this array each Monday.
 window.ISSUES = [
   {
+    date: "2026-11-23",
+    range: "Nov 16 – 23, 2026",
+    title: "Anthropic Prices the Largest IPO on Record",
+    topics: ["Anthropic IPO", "GPT-6.2 Astra & Sol", "Gemini 4 Neon", "AI supply-chain breaches", "Nvidia earnings"],
+    intro: "Anthropic began trading after a record $81.3B IPO, OpenAI and Google shipped cheaper frontier models, and researchers showed attackers targeting the AI supply chain itself.",
+    highlights: [
+      "Anthropic priced 980M shares at $83, above its range, and opened at $111.50 on Nasdaq.",
+      "OpenAI released GPT-6.2 Astra and Sol, and Google launched Gemini 4 Neon at $3 / $15 per million tokens.",
+      "Dragos found three breached inference providers, and OpenRouter removed three providers from its platform."
+    ],
+    stories: 14,
+    readMin: 6,
+    url: "ai-newsletter/2026-11-23.html"
+  },
+  {
     date: "2026-11-16",
     range: "Nov 9 – 16, 2026",
     title: "Anthropic Sets Its IPO Terms",
