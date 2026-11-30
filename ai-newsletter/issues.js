@@ -2,6 +2,21 @@
 // The weekly newsletter task adds one entry at the top of this array each Monday.
 window.ISSUES = [
   {
+    date: "2026-11-30",
+    range: "Nov 23 – 30, 2026",
+    title: "Anthropic Slips Below Its IPO Price in Its First Week",
+    topics: ["Anthropic shares", "OpenAI's 9/4 preprint", "Claude Ship", "AI-assisted ransomware", "Chariot-1"],
+    intro: "Anthropic's shares traded below their $83 offer price a week after listing, OpenAI claimed a final answer on matrix multiplication, and researchers caught a ransomware affiliate working with an open-source coding agent.",
+    highlights: [
+      "Anthropic closed at $81.91 on Nov 24, below its $83 IPO price, as insider sales and AI-spending doubts weighed on the stock.",
+      "Anthropic launched Claude Ship, with Code Review generally available and agents for fixing and approving pull requests in beta.",
+      "CloudSEK showed a Rhysida ransomware affiliate using the OpenCode agent for reconnaissance and tooling during intrusions."
+    ],
+    stories: 13,
+    readMin: 4,
+    url: "ai-newsletter/2026-11-30.html"
+  },
+  {
     date: "2026-11-23",
     range: "Nov 16 – 23, 2026",
     title: "Anthropic Prices the Largest IPO on Record",

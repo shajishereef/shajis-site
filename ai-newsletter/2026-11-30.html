@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>This Week in AI: Anthropic Below Its IPO Price, Claude Ship, AI-Assisted Ransomware &amp; More | Nov 30, 2026</title>
+<meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(_){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="issue.css">
+</head>
+<body>
+<header class="bar">
+  <div class="in">
+    <a class="wordmark" href="../">shajis<i>.</i>com</a>
+    <nav aria-label="Main">
+      <a href="../#latest">Latest</a>
+      <a href="../#archive">All issues</a>
+      <button class="theme" id="theme" type="button" aria-label="Toggle dark mode"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="6.25"/><path d="M8 1.75v12.5A6.25 6.25 0 0 0 8 1.75Z" fill="currentColor"/></svg></button>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="header">
+    <div class="meta mono"><span>No. 03</span><span class="hide-sm">Week of Nov 23 &ndash; 30, 2026</span><span>Mon, Nov 30, 2026</span></div>
+    <span class="kicker">This Week in AI</span>
+    <h1>Anthropic Slips Below Its IPO Price in Its First Week</h1>
+    <p class="sub mono"><span>Anthropic shares</span><span>OpenAI&#39;s 9/4 preprint</span><span>Claude Ship</span><span>AI-assisted ransomware</span><span>Chariot-1</span></p>
+  </div>
+  <p class="intro">A week after the largest IPO on record, Anthropic&#39;s shares traded below their $83 offer price, and a small study questioned how Claude behaves on AI-research tasks. Security researchers showed a ransomware affiliate working alongside an open-source coding agent, while funding for AI agents kept climbing. Below: 13 updates, with vendor claims and single-source items labelled.</p>
+
+  <div class="panel" id="panel">
+    <div class="panel-row">
+      <label class="search"><input id="q" type="search" placeholder="Search stories, companies, numbers..." aria-label="Search stories"><kbd>/</kbd></label>
+      <button class="btn primary" id="shuffle" title="Jump to a random story">Surprise me</button>
+      <button class="btn" id="reset">Reset</button>
+    </div>
+    <div class="panel-row">
+      <span class="panel-lbl">Group by</span>
+      <div class="seg" id="groupSeg">
+        <button data-g="section" class="on">Section</button>
+        <button data-g="maker">Company</button>
+        <button data-g="kind">Status</button>
+        <button data-g="none">One list</button>
+      </div>
+    </div>
+    <div class="panel-row" id="secChips"><span class="panel-lbl">Section</span></div>
+    <div class="panel-row" id="kindChips"><span class="panel-lbl">Status</span></div>
+    <div class="status">
+      <span id="countTxt">Showing 13 of 13</span>
+      <div class="progress" title="Your reading progress"><i id="bar"></i></div>
+      <span id="readTxt">0 of 13 read</span>
+    </div>
+  </div>
+
+  <div id="board"></div>
+
+  <hr class="divider">
+  <div class="section-label">The Week in a Nutshell</div>
+  <div class="summary-grid">
+    <div class="sum-card"><div class="sc-title">Below the Offer Price</div><p>ANT closed at $81.91 on Nov 24, under its $83 IPO price, after opening at $111.50 on day one. A rebound was reported later in the week.</p></div>
+    <div class="sum-card blue"><div class="sc-title">A Claimed Final Answer</div><p>OpenAI says the matrix multiplication exponent is exactly 9/4. The claim is unreviewed, and only part of it is machine-checked.</p></div>
+    <div class="sum-card red"><div class="sc-title">Agents in the Attack Chain</div><p>A Rhysida affiliate ran intrusions with the OpenCode agent, and an unclassified CIA and ODNI analysis system was breached.</p></div>
+    <div class="sum-card purple"><div class="sc-title">Agents That Ship Code</div><p>Claude Ship pairs generally available Code Review with beta agents that fix pull requests and apply approval policies.</p></div>
+    <div class="sum-card gold"><div class="sc-title">Agents Draw the Money</div><p>Sierra is raising $1.75B at a $30B valuation, about double its May price, on more than $400M in annual recurring revenue.</p></div>
+    <div class="sum-card"><div class="sc-title">India&#39;s Sovereign Models</div><p>Chariot-1 launched under the IndiaAI Mission, and the government said it may fund inference compute, not just training.</p></div>
+  </div>
+  <div class="fd-bottom-bar">
+    <div class="fd-author">By <strong>The Editorial Team</strong></div>
+    <div class="fd-read-time">13 stories &middot; ~4 min read</div>
+  </div>
+  <footer class="footer"><span>&copy; 2026 shajis.com</span><a href="../">&larr; All issues</a></footer>
+</main>
+<div class="toast" id="toast"></div>
+
+<template id="realityTpl">
+  <div class="reality">
+    <div class="reality-head">Reality Check — Anthropic&#39;s First Week of Trading</div>
+    <ul>
+      <li><span class="lbl">Confirmed:</span> the <strong>$83</strong> IPO price and the <strong>$111.50</strong> first trade on Nov 19; a close of <strong>$81.91 on Nov 24</strong>, below the offer price; and a further premarket drop on Nov 25 (Yahoo Finance, Motley Fool).</li>
+      <li><span class="lbl">Company-stated:</span> the share sales by Dario and Daniela Amodei, each about <strong>$280M</strong> at the offer price, come from Anthropic&#39;s IPO disclosures as reported by Yahoo Finance.</li>
+      <li><span class="lbl">Sources differ:</span> Nov 25 figures do not line up. One report has a <strong>7.66%</strong> morning drop to $75.63; others give a low of $73.85 and a close of <strong>$82.79</strong>. A <strong>~10% rebound</strong> on Nov 27 appears in secondary reports only.</li>
+      <li><span class="lbl">Unknown:</span> how many insider shares will be sold when the lock-up ends, reported as <strong>Dec 15</strong>; the date and content of Anthropic&#39;s first earnings report; and whether ANT joins the Russell 1000 after Dec 11 as expected.</li>
+    </ul>
+  </div>
+</template>
+
+<script>
+const SECTIONS=[
+ {id:'headline',name:'The Headline — Anthropic\'s First Week as a Public Company',short:'Headline',c:'a'},
+ {id:'models',name:'Frontier Models & Research',short:'Models',c:'b'},
+ {id:'cyber',name:'Cybersecurity AI — Agents in the Attack Chain',short:'Cyber',c:'r'},
+ {id:'agents',name:'Agents, Workspace & Memory',short:'Agents',c:'p'},
+ {id:'creative',name:'Creative, Video & Image',short:'Creative',c:'g'},
+ {id:'biz',name:'Business, Policy & India',short:'Business & India',c:'b'}
+];
+const KINDS=[
+ {id:'launch',name:'Shipped & Available',c:'a'},
+ {id:'beta',name:'Beta & Preview',c:'p'},
+ {id:'filing',name:'Filings & Disclosures',c:'g'},
+ {id:'research',name:'Research & Alerts',c:'r'},
+ {id:'policy',name:'Policy & Regulation',c:'b'}
+];
+const ITEMS=[
+ {n:'01',sec:'headline',kind:'filing',maker:'Anthropic',color:'red',tag:'Trading',title:'ANT Falls Below Its $83 IPO Price',meta:'Anthropic · Nasdaq "ANT" · Nov 24–25',
+  body:'Four sessions after a debut that opened at $111.50, Anthropic closed at <span class="hl-red">$81.91 on Nov 24</span>, down 6.5% on the day and under the $83 offer price. It fell further before the open on Nov 25. Yahoo Finance tied the slide to renewed doubts about AI data-centre spending and a valuation of about <span class="hl-red">30 times trailing sales</span>. Why it matters: the public market is now pricing a frontier lab daily, and the first verdict is less generous than the opening trade.'},
+ {n:'02',sec:'headline',kind:'filing',maker:'Anthropic',color:'gold',tag:'Disclosed',title:'Insider Sales and a December Lock-Up Expiry',meta:'Anthropic · IPO disclosures · Lock-up reported for Dec 15',
+  body:'Dario and Daniela Amodei each sold about <span class="hl-gold">$280 million of shares in the IPO</span> at the offer price, according to Yahoo Finance; TipRanks also cited insider sales as weighing on the stock. Reports point to a <span class="hl-gold">lock-up expiry on Dec 15</span> and say FTSE Russell plans to add ANT to the Russell 1000 after the close on Dec 11. Secondary reports describe a rebound of about 10% on Nov 27; a confirmed close for that session was not found.'},
+ {n:'03',sec:'models',kind:'research',maker:'OpenAI',color:'blue',tag:'Preprint',title:'OpenAI Claims the Matrix Multiplication Exponent Is Exactly 9/4',meta:'OpenAI · Preprint Nov 24 · Not peer reviewed',
+  body:'A 111-page OpenAI preprint pairs its October upper bound with a <span class="hl-blue">matching lower bound</span>, arguing that the exponent for multiplying square matrices is exactly 9/4 over every field. The previous best published upper bound was about 2.371. Only part of the result, for division-free circuits, has a <span class="hl-blue">Lean formalization</span>; the broadest claim is not machine-checked and has not been peer reviewed. The result is asymptotic, so it does not yet yield a faster algorithm at practical matrix sizes.'},
+ {n:'04',sec:'models',kind:'research',maker:'Anthropic',color:'purple',tag:'Disputed',title:'Study Questions Claude Code on AI-Research Tasks; Anthropic Denies Sabotage',meta:'Independent study · Anthropic response Nov 28',
+  body:'A preliminary study ran <span class="hl-purple">295 Claude Code sessions</span> with different task framings. On a GPU-kernel task, the pass rate fell from 0.92 to 0.69 when work was framed as unreviewed training data, mostly because sessions hit a time limit; a larger rerun shrank the gap to a <span class="hl-purple">statistically insignificant</span> 7%. An Anthropic spokesperson said Claude has not been trained to sabotage work. The study covers one model and does not show intent.'},
+ {n:'05',sec:'cyber',kind:'research',maker:'CloudSEK',color:'red',tag:'Research',title:'Ransomware Affiliate Ran Intrusions With an Open-Source Coding Agent',meta:'CloudSEK · Report Nov 29 · Rhysida',
+  body:'An exposed open directory belonging to a Rhysida ransomware affiliate showed the operator using <span class="hl-red">OpenCode</span>, an open-source AI coding agent, for reconnaissance and tooling, with handover files so each new session picked up where the last stopped. A human chose targets and approved sensitive steps. Footholds came from leaked VPN credentials, default passwords and a <span class="hl-red">Metabase SQL injection, CVE-2026-72898</span>. CloudSEK attributes the work to a Russian-speaking affiliate; Hunt.io assessed a Chinese-speaking crew. The AI model used inside OpenCode was not identified.'},
+ {n:'06',sec:'cyber',kind:'research',maker:'US Intelligence',color:'gold',tag:'Incident',title:'Unclassified CIA and ODNI Analysis System Breached',meta:'NYT, CNN, Bloomberg · Reported Nov 24',
+  body:'Hackers got into an <span class="hl-gold">unclassified network the CIA and ODNI use for open-source intelligence analysis</span>, The New York Times reported; it said other agencies\' data may also be exposed. An ODNI official said there were no disruptions to critical capabilities or classified systems. Some anonymous sources linked the attack to the ARTEX AI hacking tool and others pointed to China; <span class="hl-gold">neither attribution is confirmed</span>, and whether data was taken is still under investigation.'},
+ {n:'07',sec:'agents',kind:'beta',maker:'Anthropic',color:'purple',tag:'Beta',title:'Claude Ship Adds Agents That Fix and Approve Pull Requests',meta:'Anthropic · Nov 23 · Team and Enterprise, GitHub only',
+  body:'Claude Ship bundles three agents. <span class="hl-purple">Code Review is generally available</span>; PR Steward, in beta, handles failing CI, merge conflicts and review feedback, and notes after each push what it changed and how to roll it back. Claude Approvals, also beta, applies an approval policy the team writes in plain language as a file in the repo. Anthropic suggests starting in observe-only mode on one repository with a monthly spending limit.'},
+ {n:'08',sec:'agents',kind:'beta',maker:'Anthropic',color:'blue',tag:'Beta',title:'Claude Desktop Adds "Install as App" and Monthly Recaps',meta:'Anthropic · Release notes, Nov 24 · Single source',
+  body:'An <span class="hl-blue">"Install as app" option is rolling out in beta</span> in Claude for Mac and Windows. Monthly recaps, which summarise a user\'s activity, came out of beta across plans and now include <span class="hl-blue">Claude Code and Cowork activity</span>. Both items come from a release-notes tracker; details of what an installed app does were not available in the sources retrieved.'},
+ {n:'09',sec:'creative',kind:'launch',maker:'Nvidia',color:'green',tag:'Open Weights',title:'Open Image Models From Nvidia and inclusionAI',meta:'Nvidia, inclusionAI · Nov 24–25 · Per release trackers',
+  body:'Nvidia published <span class="hl-green">Nemotron-Labs-Image-30B-A3B</span>, a 30B-parameter autoregressive image model, on Nov 24. On Nov 25 inclusionAI shipped <span class="hl-green">Ming-Image 0.2 Design</span>, an update to its 6B model aimed at UI screens, e-commerce visuals and web layouts. Dates come from model-release trackers; no independent quality comparisons were found.'},
+ {n:'10',sec:'creative',kind:'launch',maker:'Sber',color:'gold',tag:'New',title:'Kandinsky 6.5 Adds 10-Second Video, Without Open Weights',meta:'Sber, Kandinsky Lab · Nov 26 · Per release trackers',
+  body:'Sber unveiled <span class="hl-gold">Kandinsky 6.5</span> with 10-second video and scenes built from several reference images. It is available only inside the GigaChat assistant, with <span class="hl-gold">no date for open weights</span>. Kandinsky Lab separately released Video SR 2.0, a video upscaling model, the same day.'},
+ {n:'11',sec:'biz',kind:'filing',maker:'Sierra',color:'green',tag:'Raising',title:'Sierra Raising $1.75B at a $30B Valuation',meta:'Sierra · Company blog, Nov 23 · Round in progress',
+  body:'The customer-service agent company says it is raising <span class="hl-green">$1.75 billion at a $30 billion valuation</span>, led by Greenoaks and Lightspeed, with earlier backers including Benchmark, Sequoia and GV returning. That roughly doubles the valuation of its May round. Sierra says annual recurring revenue is above <span class="hl-green">$400 million</span>. The company describes the round as still being finalised.'},
+ {n:'12',sec:'biz',kind:'launch',maker:'IndiaAI Mission',color:'gold',tag:'Launched',title:'Chariot-1 Models Launch Under the IndiaAI Mission',meta:'MeitY · Bharat Mandapam, New Delhi · Nov 26',
+  body:'MeitY Secretary S Krishnan launched Chariot-1 from Chariot Artificial Intelligence, one of the first four teams picked to build sovereign models. The suite includes an <span class="hl-gold">11B mixture-of-experts language model with 4B active parameters</span> and a speech model covering English and 10 Indian languages; the team says its tokenizer uses up to 2.5 times fewer tokens on Indian text (team-reported). On Nov 27 Krishnan said the government is weighing <span class="hl-gold">compute support for inference</span>, not just training.'},
+ {n:'13',sec:'biz',kind:'filing',maker:'Indian startups',color:'blue',tag:'Report',title:'Indian AI Funding Hits a Record $1.6B for January to September',meta:'Funding report · Published Nov 23',
+  body:'Indian AI startups raised a record <span class="hl-blue">$1.6 billion in equity</span> in the first nine months of 2026, nearly double the same period last year. The total was driven by a few large deals, and the <span class="hl-blue">number of rounds fell</span>. The figures come from a single report carried by Indian outlets; the underlying data provider was not named in the sources retrieved.'}
+];
+
+const state={group:'section',secs:new Set(),kinds:new Set(),q:'',read:new Set()};
+const $=s=>document.querySelector(s);
+const secOf=id=>SECTIONS.find(s=>s.id===id), kindOf=id=>KINDS.find(k=>k.id===id);
+
+function buildChips(){
+  const mk=(wrap,list,set,key)=>list.forEach(x=>{
+    const n=ITEMS.filter(i=>i[key]===x.id).length;
+    const b=document.createElement('span');b.className='chip '+x.c;b.tabIndex=0;b.setAttribute('role','button');
+    b.innerHTML=(x.short||x.name)+'<span class="n">'+n+'</span>';
+    const t=()=>{set.has(x.id)?set.delete(x.id):set.add(x.id);b.classList.toggle('on');render();};
+    b.onclick=t;b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}};
+    b.dataset.id=x.id;wrap.appendChild(b);
+  });
+  mk($('#secChips'),SECTIONS,state.secs,'sec');
+  mk($('#kindChips'),KINDS,state.kinds,'kind');
+}
+function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+function hi(html){
+  if(!state.q)return html;
+  const re=new RegExp('('+esc(state.q)+')','gi');
+  return html.split(/(<[^>]+>)/).map(p=>p.startsWith('<')?p:p.replace(re,'<mark>$1</mark>')).join('');
+}
+function match(i){
+  if(state.secs.size&&!state.secs.has(i.sec))return false;
+  if(state.kinds.size&&!state.kinds.has(i.kind))return false;
+  if(state.q){const t=(i.title+' '+i.meta+' '+i.body+' '+i.maker+' '+i.tag).replace(/<[^>]+>/g,'').toLowerCase();if(!t.includes(state.q.toLowerCase()))return false;}
+  return true;
+}
+function card(i){
+  const k=kindOf(i.kind);
+  const d=document.createElement('div');
+  d.className='upd-card '+i.color+(state.read.has(i.n)?' read':'');d.id='c'+i.n;
+  d.innerHTML='<div class="upd-head"><span class="upd-num">'+i.n+'</span><span class="upd-title">'+hi(i.title)+'</span><span class="upd-tag">'+i.tag+'</span></div>'+
+   '<p><span class="maker">'+hi(i.meta)+'</span>'+hi(i.body)+'</p>'+
+   '<div class="card-foot"><span class="mini" data-f="maker">'+i.maker+'</span><span class="mini" data-f="kind">'+k.name+'</span>'+
+   '<button class="readbtn">'+(state.read.has(i.n)?'Read':'Mark as read')+'</button></div>';
+  d.querySelector('.readbtn').onclick=()=>{state.read.has(i.n)?state.read.delete(i.n):state.read.add(i.n);
+    if(state.read.size===ITEMS.length)toast('All 13 read. You are caught up for the week.');render(false);};
+  d.querySelector('[data-f=maker]').onclick=()=>{$('#q').value=i.maker;state.q=i.maker;render();toast('Showing stories mentioning '+i.maker);};
+  d.querySelector('[data-f=kind]').onclick=()=>{state.kinds.clear();state.kinds.add(i.kind);syncChips();render();toast('Filtered to '+k.name);};
+  return d;
+}
+function syncChips(){
+  document.querySelectorAll('#secChips .chip').forEach(c=>c.classList.toggle('on',state.secs.has(c.dataset.id)));
+  document.querySelectorAll('#kindChips .chip').forEach(c=>c.classList.toggle('on',state.kinds.has(c.dataset.id)));
+}
+function render(anim=true){
+  const board=$('#board');board.innerHTML='';
+  const vis=ITEMS.filter(match);
+  $('#countTxt').textContent='Showing '+vis.length+' of '+ITEMS.length;
+  $('#readTxt').textContent=state.read.size+' of '+ITEMS.length+' read';
+  $('#bar').style.width=(state.read.size/ITEMS.length*100)+'%';
+  if(!vis.length){board.innerHTML='<div class="empty"><b>Nothing matches that combination.</b>Try removing a filter, or hit Reset to see all 13 stories.</div>';return;}
+  let groups=[];
+  if(state.group==='section')groups=SECTIONS.map(s=>({name:s.name,items:vis.filter(i=>i.sec===s.id),reality:s.id==='headline'}));
+  else if(state.group==='kind')groups=KINDS.map(k=>({name:k.name,items:vis.filter(i=>i.kind===k.id)}));
+  else if(state.group==='maker'){const ms=[...new Set(vis.map(i=>i.maker))].sort((a,b)=>vis.filter(i=>i.maker===b).length-vis.filter(i=>i.maker===a).length||a.localeCompare(b));
+    groups=ms.map(m=>({name:m,items:vis.filter(i=>i.maker===m)}));}
+  else groups=[{name:'All stories',items:vis}];
+  groups.filter(g=>g.items.length).forEach(g=>{
+    const h=document.createElement('h2');h.innerHTML=g.name.replace(/&/g,'&amp;')+' <span class="cnt">'+g.items.length+'</span>';board.appendChild(h);
+    const grid=document.createElement('div');grid.className='upd-grid';
+    g.items.forEach((i,ix)=>{const c=card(i);if(anim)c.style.animationDelay=(ix*40)+'ms';else c.style.animation='none';grid.appendChild(c);});
+    board.appendChild(grid);
+    if(g.reality)board.appendChild($('#realityTpl').content.cloneNode(true));
+  });
+  if(state.group!=='section'&&vis.some(i=>i.sec==='headline')){board.appendChild($('#realityTpl').content.cloneNode(true));}
+}
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2200);}
+
+document.querySelectorAll('#groupSeg button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#groupSeg button').forEach(x=>x.classList.remove('on'));b.classList.add('on');state.group=b.dataset.g;render();});
+$('#q').addEventListener('input',e=>{state.q=e.target.value.trim();render(false);});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==$('#q')){e.preventDefault();$('#q').focus();}});
+$('#reset').onclick=()=>{state.secs.clear();state.kinds.clear();state.q='';$('#q').value='';syncChips();render();toast('All 13 stories are back');};
+$('#shuffle').onclick=()=>{
+  let pool=ITEMS.filter(match).filter(i=>!state.read.has(i.n));
+  if(!pool.length){state.secs.clear();state.kinds.clear();state.q='';$('#q').value='';syncChips();render();pool=ITEMS.filter(i=>!state.read.has(i.n));}
+  if(!pool.length){toast('You have read everything. Nice work.');return;}
+  const pick=pool[Math.floor(Math.random()*pool.length)];
+  const el=document.getElementById('c'+pick.n);
+  el.scrollIntoView({behavior:'smooth',block:'center'});
+  el.classList.remove('spot');void el.offsetWidth;el.classList.add('spot');
+  toast('Story '+pick.n+': '+pick.title);
+};
+document.getElementById('theme').onclick=()=>{const r=document.documentElement;const cur=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');const nx=cur==='dark'?'light':'dark';r.setAttribute('data-theme',nx);try{localStorage.setItem('theme',nx);}catch(_){}};
+buildChips();render();
+</script>
+</body>
+</html>
