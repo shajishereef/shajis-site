@@ -2,6 +2,21 @@
 // The weekly newsletter task adds one entry at the top of this array each Monday.
 window.ISSUES = [
   {
+    date: "2026-12-07",
+    range: "Nov 30 – Dec 7, 2026",
+    title: "AI Labs Say Their Models Found Weaknesses in Internet Cryptography",
+    topics: ["Cryptography findings", "Post-quantum migration", "Pacing the frontier", "Grok Build", "Cognition at $78B"],
+    intro: "OpenAI and Anthropic said unreleased models found weaknesses in internet cryptography, the NSA urged a faster post-quantum move, and both labs set out ways to slow or limit frontier training.",
+    highlights: [
+      "OpenAI and Anthropic said unreleased models found cryptography weaknesses, reported them to the US government and withheld the details.",
+      "Anthropic pushed its next pretraining run to January, and OpenAI proposed evolving limits on superintelligence.",
+      "Cognition raised more than $3B at a $78B valuation, and Cursor was renamed Grok Build."
+    ],
+    stories: 16,
+    readMin: 5,
+    url: "ai-newsletter/2026-12-07.html"
+  },
+  {
     date: "2026-11-30",
     range: "Nov 23 – 30, 2026",
     title: "Anthropic Slips Below Its IPO Price in Its First Week",
