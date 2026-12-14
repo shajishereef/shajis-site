@@ -2,6 +2,21 @@
 // The weekly newsletter task adds one entry at the top of this array each Monday.
 window.ISSUES = [
   {
+    date: "2026-12-14",
+    range: "Dec 7 – 14, 2026",
+    title: "Suspected AI-Assisted Attacks Hit Unemployment Systems in at Least 17 States",
+    topics: ["Unemployment-system attacks", "GPT-6.3 Astra", "Claude Duet", "Nano Banana 3", "AI safety law push"],
+    intro: "Attacks that officials believe were partly AI-assisted knocked state unemployment portals offline, OpenAI shipped GPT-6.3 Astra, and Microsoft asked Congress for power to halt dangerous model releases.",
+    highlights: [
+      "Attacks reached unemployment systems in at least 17 states, several portals went offline, and the Labor Department opened a criminal investigation.",
+      "OpenAI released GPT-6.3 Astra with native audio and video input and a Persistent mode that runs up to 24 hours.",
+      "Anthropic took Claude Duet out of research preview in more than 150 countries, and Meta opened its Muse agent across the EU."
+    ],
+    stories: 16,
+    readMin: 5,
+    url: "ai-newsletter/2026-12-14.html"
+  },
+  {
     date: "2026-12-07",
     range: "Nov 30 – Dec 7, 2026",
     title: "AI Labs Say Their Models Found Weaknesses in Internet Cryptography",

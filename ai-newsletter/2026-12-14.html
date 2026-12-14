@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>This Week in AI: Attacks on Unemployment Systems, GPT-6.3 Astra, Claude Duet &amp; More | Dec 14, 2026</title>
+<meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(_){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="issue.css">
+</head>
+<body>
+<header class="bar">
+  <div class="in">
+    <a class="wordmark" href="../">shajis<i>.</i>com</a>
+    <nav aria-label="Main">
+      <a href="../#latest">Latest</a>
+      <a href="../#archive">All issues</a>
+      <button class="theme" id="theme" type="button" aria-label="Toggle dark mode"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="6.25"/><path d="M8 1.75v12.5A6.25 6.25 0 0 0 8 1.75Z" fill="currentColor"/></svg></button>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="header">
+    <div class="meta mono"><span>No. 05</span><span class="hide-sm">Week of Dec 7 &ndash; 14, 2026</span><span>Mon, Dec 14, 2026</span></div>
+    <span class="kicker">This Week in AI</span>
+    <h1>Suspected AI-Assisted Attacks Hit Unemployment Systems in at Least 17 States</h1>
+    <p class="sub mono"><span>Unemployment-system attacks</span><span>GPT-6.3 Astra</span><span>Claude Duet</span><span>Nano Banana 3</span><span>AI safety law push</span></p>
+  </div>
+  <p class="intro">Attacks that officials believe were partly AI-assisted knocked state unemployment portals offline, and security firms described AI-driven intrusions at financial companies and at a security vendor. OpenAI shipped GPT-6.3 Astra, agents from Anthropic and Meta reached more people, and Microsoft asked Congress for the power to halt dangerous model releases. Below: 16 updates, with vendor claims and single-source items labelled.</p>
+
+  <div class="panel" id="panel">
+    <div class="panel-row">
+      <label class="search"><input id="q" type="search" placeholder="Search stories, companies, numbers..." aria-label="Search stories"><kbd>/</kbd></label>
+      <button class="btn primary" id="shuffle" title="Jump to a random story">Surprise me</button>
+      <button class="btn" id="reset">Reset</button>
+    </div>
+    <div class="panel-row">
+      <span class="panel-lbl">Group by</span>
+      <div class="seg" id="groupSeg">
+        <button data-g="section" class="on">Section</button>
+        <button data-g="maker">Company</button>
+        <button data-g="kind">Status</button>
+        <button data-g="none">One list</button>
+      </div>
+    </div>
+    <div class="panel-row" id="secChips"><span class="panel-lbl">Section</span></div>
+    <div class="panel-row" id="kindChips"><span class="panel-lbl">Status</span></div>
+    <div class="status">
+      <span id="countTxt">Showing 16 of 16</span>
+      <div class="progress" title="Your reading progress"><i id="bar"></i></div>
+      <span id="readTxt">0 of 16 read</span>
+    </div>
+  </div>
+
+  <div id="board"></div>
+
+  <hr class="divider">
+  <div class="section-label">The Week in a Nutshell</div>
+  <div class="summary-grid">
+    <div class="sum-card"><div class="sc-title">Public Services Under Attack</div><p>Unemployment systems in at least 17 states were hit, several went offline, and the Labor Department opened a criminal inquiry. AI&#39;s exact role is not yet public.</p></div>
+    <div class="sum-card blue"><div class="sc-title">Astra Works All Day</div><p>GPT-6.3 Astra adds native audio and video input and a Persistent mode that runs up to 24 hours, at unchanged API prices.</p></div>
+    <div class="sum-card purple"><div class="sc-title">Agents Drop the Waitlists</div><p>Claude Duet left research preview in 150+ countries, and Meta opened its Muse agent to adults across the EU.</p></div>
+    <div class="sum-card green"><div class="sc-title">Editable Images, Longer Clips</div><p>Nano Banana 3 edits single objects and splits images into layers, HappyWan makes 45-second clips, and Gemini Transcribe 1 now powers YouTube captions.</p></div>
+    <div class="sum-card red"><div class="sc-title">Calls to Halt and Pause</div><p>Microsoft asked Congress for power to stop dangerous releases, Newsom told agencies to prepare for new bills, and Hawley proposed a data-center pause.</p></div>
+    <div class="sum-card gold"><div class="sc-title">Money for Applied AI</div><p>Rogo raised $400M for AI in finance, Conduct reached $1.35B, and India&#39;s Oolka raised $45M as its AI rulebook stays pending.</p></div>
+  </div>
+  <div class="fd-bottom-bar">
+    <div class="fd-author">By <strong>The Editorial Team</strong></div>
+    <div class="fd-read-time">16 stories &middot; ~5 min read</div>
+  </div>
+  <footer class="footer"><span>&copy; 2026 shajis.com</span><a href="../">&larr; All issues</a></footer>
+</main>
+<div class="toast" id="toast"></div>
+
+<template id="realityTpl">
+  <div class="reality">
+    <div class="reality-head">Reality Check — The Unemployment-System Attacks</div>
+    <ul>
+      <li><span class="lbl">Confirmed:</span> attacks reached unemployment systems in <strong>at least 17 states</strong> over about six days, according to an official speaking to the AP; at least <strong>seven states</strong> took portals offline; the Labor Department&#39;s Office of Inspector General opened a <strong>criminal investigation</strong>; and Maryland declared a state of emergency (CBS News, Nextgov, Washington Post, CNBC).</li>
+      <li><span class="lbl">Officials and vendors say:</span> officials believe <strong>AI played a part</strong> in several intrusions. Separately, Group-IB says AI-driven intrusions reached <strong>54 financial organisations</strong> since August, and Fortra calls its own incident AI-driven; both are company accounts.</li>
+      <li><span class="lbl">Sources differ:</span> on <strong>which states</strong> were affected and how far systems have recovered (one official says Maryland is back up), and on how much of the recent surge in attacks should be put down to AI at all.</li>
+      <li><span class="lbl">Unknown:</span> <strong>who is behind</strong> the attacks, which AI tools were used and for what, whether claimant data was taken, and whether the incidents are linked to each other.</li>
+    </ul>
+  </div>
+</template>
+
+<script>
+const SECTIONS=[
+ {id:'headline',name:'The Headline — AI-Assisted Attacks Hit Public Services and Finance',short:'Headline',c:'r'},
+ {id:'models',name:'Frontier Models',short:'Models',c:'b'},
+ {id:'agents',name:'Agents, Workspace & Memory',short:'Agents',c:'p'},
+ {id:'creative',name:'Creative Image, Video & Voice',short:'Creative',c:'g'},
+ {id:'policy',name:'Policy & Regulation',short:'Policy',c:'b'},
+ {id:'biz',name:'Business, Funding & India',short:'Business & India',c:'a'}
+];
+const KINDS=[
+ {id:'launch',name:'Shipped & Available',c:'a'},
+ {id:'beta',name:'Beta & Preview',c:'p'},
+ {id:'filing',name:'Funding & Disclosures',c:'g'},
+ {id:'research',name:'Research & Alerts',c:'r'},
+ {id:'policy',name:'Policy & Proposals',c:'b'}
+];
+const ITEMS=[
+ {n:'01',sec:'headline',kind:'research',maker:'US states',color:'red',tag:'Investigating',title:'Suspected AI-Assisted Attacks Hit Unemployment Systems in at Least 17 States',meta:'Labor Department OIG · Reported Dec 9–11 · Attackers not identified',
+  body:'Over about six days, attacks reached unemployment systems in <span class="hl-red">at least 17 states</span>, and at least seven took their portals offline, including sites in Kansas, Maryland, New Jersey, Pennsylvania and Texas. The Labor Department\'s Office of Inspector General has opened a criminal investigation. Officials believe AI played a part in several intrusions but have not said how. Maryland declared a <span class="hl-red">state of emergency</span> and paused new claims, New Jersey sent new applicants to phone filing, and some states warned that government paychecks could be delayed.'},
+ {n:'02',sec:'headline',kind:'research',maker:'Group-IB',color:'gold',tag:'Report',title:'Group-IB Recovers Logs of an AI Agent That Spent 54 Hours Inside a Financial Firm',meta:'Group-IB, "Heist on Autopilot" · Dec 10 · Victim not named',
+  body:'The security firm says one AI agent wrote more than <span class="hl-gold">2,000 attack templates</span> and about 400 scripts while inside an unnamed financial company, reaching <span class="hl-gold">15.6 million records</span>. Group-IB has not said how many records were taken. It counts AI-driven intrusions at 54 financial organisations between August and early December, against one in the first half of 2026. All figures are Group-IB\'s own, and none of the affected organisations has been named.'},
+ {n:'03',sec:'headline',kind:'research',maker:'Fortra',color:'red',tag:'Incident',title:'Fortra Revokes Every Cobalt Strike Licence After an "AI-Driven" Event',meta:'Fortra · Download server back Dec 8 · Details withheld',
+  body:'Fortra took the Cobalt Strike download server offline on Nov 30 after detecting what it calls an AI-driven cybersecurity event. It brought the server back on <span class="hl-red">Dec 8</span> with version 4.13.1 and revoked <span class="hl-red">all current licence keys</span>. It also briefly disabled external services for three other products. Fortra believes customer data and download packages were not affected, but has not said how AI was involved or why every key was revoked. Descriptions of the incident as a supply-chain attack are unconfirmed.'},
+ {n:'04',sec:'models',kind:'launch',maker:'OpenAI',color:'blue',tag:'New',title:'OpenAI Releases GPT-6.3 Astra With a 24-Hour Persistent Mode',meta:'OpenAI · Dec 11 · ChatGPT, Codex and API',
+  body:'The new ChatGPT flagship is OpenAI\'s first model to take in <span class="hl-blue">motion and sound directly</span>. A Persistent mode in Codex and the Responses API lets it work on one request for up to 24 hours. API pricing is unchanged from GPT-6.2 Astra at <span class="hl-blue">$8 / $40</span> per million input/output tokens, and Plus, Pro and Business users get 3x their previous usage. OpenAI says the model leads seven of nine published benchmarks (vendor-reported). Artificial Analysis scores it 64 on its Intelligence Index at Max effort, a narrow lead over Claude Fable 5.2.'},
+ {n:'05',sec:'agents',kind:'launch',maker:'Anthropic',color:'purple',tag:'Available',title:'Claude Duet Leaves Research Preview and Drops Its Waitlist',meta:'Anthropic · Dec 10 · Not yet in the EEA, UK or Switzerland',
+  body:'Anthropic\'s proactive work agent is now open to Pro, Max, Ultra and Team subscribers in <span class="hl-purple">more than 150 countries</span> on iOS, Android, Mac and the web; Enterprise stays in private beta. Duet switches on for Team organisations on <span class="hl-purple">Dec 17</span> unless an owner turns it off first. Anthropic says Duet now asks about a third less often before starting email, calendar and document work (company-stated). It still asks before payments and deletions, and it draws on the same usage limits as Claude and Claude Code. Anthropic\'s help page warns that emails and websites Duet reads can contain misleading instructions.'},
+ {n:'06',sec:'agents',kind:'launch',maker:'Meta',color:'blue',tag:'Expanded',title:'Meta Brings Its Muse Agent to the EU',meta:'Meta · Dec 7 · Adults 18 and over',
+  body:'Muse, the personal agent Meta launched in the US in September and the UK in November, is now available to adults across the <span class="hl-blue">European Union</span> on iOS, Android, the web and inside WhatsApp. It is <span class="hl-blue">free</span>, with optional subscriptions for heavier use. Meta says Muse conversations are not shared with its advertising systems. Coverage notes open questions about data access and opt-outs, and the launch post cites no specific EU rule.'},
+ {n:'07',sec:'creative',kind:'launch',maker:'Google',color:'green',tag:'New',title:'Nano Banana 3 Adds Object-Level Edits and Image Layers',meta:'Google · Dec 8 · Gemini app, AI Studio, Gemini API',
+  body:'Google\'s new image model can change <span class="hl-green">a single object</span> without touching the rest of a scene. It can also split a flat image into background, object and text layers and produce transparent backgrounds. It generates at 1K and 2K and can upscale to <span class="hl-green">4K or 8K</span>. Gemini users 18 and over can use it, with limits set by plan, and developers can reach it on the paid Gemini API tier. Google published no benchmarks or API pricing. Every output carries SynthID and C2PA credentials.'},
+ {n:'08',sec:'creative',kind:'launch',maker:'Alibaba',color:'gold',tag:'New',title:'Alibaba\'s HappyWan Makes 45-Second Video Clips in One Pass',meta:'Alibaba Cloud · Dec 7–8 · Model Studio',
+  body:'HappyWan raises single-run generation from 30 to <span class="hl-gold">45 seconds</span>, producing dialogue, music and sound effects with the picture. It accepts up to <span class="hl-gold">70 reference inputs</span> (50 images, 10 video clips and 10 audio files). Output runs from 480p to 1080p and is priced per second, at rates that vary by region. Early testers say long clips often need trimming, and one found speech that did not match the action on screen.'},
+ {n:'09',sec:'creative',kind:'launch',maker:'Google',color:'blue',tag:'New',title:'Gemini Transcribe 1 Takes Over YouTube Captions',meta:'Google · Dec 10 · Gemini API, AI Studio, YouTube',
+  body:'Google split its speech-to-text line in two. Gemini Transcribe 1 handles recordings of up to <span class="hl-blue">eight hours</span> in 93 languages, and Transcribe Live 1 is built for voice agents and phone calls. Google estimates about <span class="hl-blue">$0.19 per hour</span> for recorded audio and $0.38 for streaming. It reports word error rate falling to 2.2% from 2.6% (vendor-reported). The models now produce automatic captions across YouTube, and Chrome and Antigravity are next.'},
+ {n:'10',sec:'policy',kind:'policy',maker:'Microsoft',color:'blue',tag:'Proposal',title:'Microsoft Asks Congress for Power to Halt Dangerous Model Releases',meta:'Microsoft · Dec 8 · 65-page white paper',
+  body:'In "AI safety can\'t wait", Brad Smith urged Congress to pass bipartisan AI safety legislation in the <span class="hl-blue">first half of 2027</span>. The plan calls for mandatory government evaluations of frontier models before release and authority to <span class="hl-blue">halt or delay</span> any judged too dangerous. It also calls for legal limits on the most dangerous capabilities, including AI that could break encryption. One account says testing would not apply to models below the frontier, including open-weight ones. Reports differ slightly on the target date.'},
+ {n:'11',sec:'policy',kind:'policy',maker:'California',color:'purple',tag:'Order',title:'Newsom Orders Agencies to Prepare for New AI Safety Bills',meta:'Executive Order N-16-26 · Dec 11 · Per secondary reports',
+  body:'California\'s governor directed state agencies to prepare for AI safety bills introduced this month. Coverage describes <span class="hl-purple">eight directives</span>, including disclosure metrics for recursive self-improvement, shutdown guidance and a <span class="hl-purple">72-hour deadline</span> to retire weak encryption. Any caps on AI labs would still need the legislature. The signed order was not read directly, and these details come from news analysis.'},
+ {n:'12',sec:'policy',kind:'policy',maker:'US Senate',color:'red',tag:'Bill',title:'Hawley Proposes a One-Year Pause on Large AI Data Centers',meta:'Sen. Josh Hawley · Dec 9 · Status reported differently',
+  body:'The Moratorium on AI Data Centers Act would pause construction and upgrades of AI data centers rated at <span class="hl-red">20 megawatts or more</span> for <span class="hl-red">one year</span> after enactment. A project could still go ahead if it meets every condition, including protection from residential rate increases, independent audits, local hearings and subsidy disclosure. Existing sites could keep operating. Hawley\'s office calls him the first Senate Republican to back such a pause. Sources differ on whether the bill has been formally introduced or is still a draft.'},
+ {n:'13',sec:'biz',kind:'filing',maker:'Rogo',color:'green',tag:'Raised',title:'Rogo Raises $400M at a $3.75B Valuation',meta:'Rogo · Dec 10 · Bessemer and General Catalyst co-led',
+  body:'The AI platform for banks and investment firms raised a <span class="hl-green">$400 million</span> Series E and says annual recurring revenue has passed <span class="hl-green">$100 million</span> (company-stated). Bloomberg had reported in November that it was raising about $350 million at the same valuation. Reports on Rogo\'s earlier rounds differ, but analysts put the new valuation at roughly five times its January mark.'},
+ {n:'14',sec:'biz',kind:'filing',maker:'Conduct',color:'gold',tag:'Raised',title:'Conduct Reaches a $1.35B Valuation',meta:'TechCrunch · Dec 10 · Iconiq-led',
+  body:'Conduct, founded by three former Palantir executives to modernise enterprise software, raised <span class="hl-gold">$100 million</span> led by Iconiq at a <span class="hl-gold">$1.35 billion</span> post-money valuation. TechCrunch presents it as a bet on legacy-system work that AI coding tools miss. Details come from a single report.'},
+ {n:'15',sec:'biz',kind:'filing',maker:'Oolka',color:'green',tag:'Raised',title:'Oolka Raises $45M for an AI Personal-Finance Agent',meta:'Oolka · Dec 10 · Bengaluru',
+  body:'The Bengaluru startup raised a <span class="hl-green">$45 million</span> Series B led by Bessemer, with Prosus Ventures joining and Accel, Lightspeed and Z47 returning, about eight months after a $14 million Series A. It says registered users grew to more than <span class="hl-green">15 million</span> from 6 million in April (company-stated). It disclosed no valuation; one unconfirmed report puts it near $200 million.'},
+ {n:'16',sec:'biz',kind:'policy',maker:'India (MeitY)',color:'gold',tag:'Pending',title:'India\'s AI Regulation Paper Is Still on Its Way',meta:'MeitY · Dec 9–12 · Consultation paper not yet public',
+  body:'IT Minister Ashwini Vaishnaw said on Dec 12 that a consultation paper on AI regulation will come <span class="hl-gold">within days</span>. In October he had said it would arrive within a month. Reports on the draft say it may extend accountability beyond developers to users, integrators and platforms under a <span class="hl-gold">risk-based framework</span>, with no blanket AI law and no pre-release approvals. It may also propose an AI Safety Fund of unstated size. The "within days" remark comes from a single report.'}
+];
+const state={group:'section',secs:new Set(),kinds:new Set(),q:'',read:new Set()};
+const $=s=>document.querySelector(s);
+const secOf=id=>SECTIONS.find(s=>s.id===id), kindOf=id=>KINDS.find(k=>k.id===id);
+
+function buildChips(){
+  const mk=(wrap,list,set,key)=>list.forEach(x=>{
+    const n=ITEMS.filter(i=>i[key]===x.id).length;
+    const b=document.createElement('span');b.className='chip '+x.c;b.tabIndex=0;b.setAttribute('role','button');
+    b.innerHTML=(x.short||x.name)+'<span class="n">'+n+'</span>';
+    const t=()=>{set.has(x.id)?set.delete(x.id):set.add(x.id);b.classList.toggle('on');render();};
+    b.onclick=t;b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}};
+    b.dataset.id=x.id;wrap.appendChild(b);
+  });
+  mk($('#secChips'),SECTIONS,state.secs,'sec');
+  mk($('#kindChips'),KINDS,state.kinds,'kind');
+}
+function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+function hi(html){
+  if(!state.q)return html;
+  const re=new RegExp('('+esc(state.q)+')','gi');
+  return html.split(/(<[^>]+>)/).map(p=>p.startsWith('<')?p:p.replace(re,'<mark>$1</mark>')).join('');
+}
+function match(i){
+  if(state.secs.size&&!state.secs.has(i.sec))return false;
+  if(state.kinds.size&&!state.kinds.has(i.kind))return false;
+  if(state.q){const t=(i.title+' '+i.meta+' '+i.body+' '+i.maker+' '+i.tag).replace(/<[^>]+>/g,'').toLowerCase();if(!t.includes(state.q.toLowerCase()))return false;}
+  return true;
+}
+function card(i){
+  const k=kindOf(i.kind);
+  const d=document.createElement('div');
+  d.className='upd-card '+i.color+(state.read.has(i.n)?' read':'');d.id='c'+i.n;
+  d.innerHTML='<div class="upd-head"><span class="upd-num">'+i.n+'</span><span class="upd-title">'+hi(i.title)+'</span><span class="upd-tag">'+i.tag+'</span></div>'+
+   '<p><span class="maker">'+hi(i.meta)+'</span>'+hi(i.body)+'</p>'+
+   '<div class="card-foot"><span class="mini" data-f="maker">'+i.maker+'</span><span class="mini" data-f="kind">'+k.name+'</span>'+
+   '<button class="readbtn">'+(state.read.has(i.n)?'Read':'Mark as read')+'</button></div>';
+  d.querySelector('.readbtn').onclick=()=>{state.read.has(i.n)?state.read.delete(i.n):state.read.add(i.n);
+    if(state.read.size===ITEMS.length)toast('All 16 read. You are caught up for the week.');render(false);};
+  d.querySelector('[data-f=maker]').onclick=()=>{$('#q').value=i.maker;state.q=i.maker;render();toast('Showing stories mentioning '+i.maker);};
+  d.querySelector('[data-f=kind]').onclick=()=>{state.kinds.clear();state.kinds.add(i.kind);syncChips();render();toast('Filtered to '+k.name);};
+  return d;
+}
+function syncChips(){
+  document.querySelectorAll('#secChips .chip').forEach(c=>c.classList.toggle('on',state.secs.has(c.dataset.id)));
+  document.querySelectorAll('#kindChips .chip').forEach(c=>c.classList.toggle('on',state.kinds.has(c.dataset.id)));
+}
+function render(anim=true){
+  const board=$('#board');board.innerHTML='';
+  const vis=ITEMS.filter(match);
+  $('#countTxt').textContent='Showing '+vis.length+' of '+ITEMS.length;
+  $('#readTxt').textContent=state.read.size+' of '+ITEMS.length+' read';
+  $('#bar').style.width=(state.read.size/ITEMS.length*100)+'%';
+  if(!vis.length){board.innerHTML='<div class="empty"><b>Nothing matches that combination.</b>Try removing a filter, or hit Reset to see all 16 stories.</div>';return;}
+  let groups=[];
+  if(state.group==='section')groups=SECTIONS.map(s=>({name:s.name,items:vis.filter(i=>i.sec===s.id),reality:s.id==='headline'}));
+  else if(state.group==='kind')groups=KINDS.map(k=>({name:k.name,items:vis.filter(i=>i.kind===k.id)}));
+  else if(state.group==='maker'){const ms=[...new Set(vis.map(i=>i.maker))].sort((a,b)=>vis.filter(i=>i.maker===b).length-vis.filter(i=>i.maker===a).length||a.localeCompare(b));
+    groups=ms.map(m=>({name:m,items:vis.filter(i=>i.maker===m)}));}
+  else groups=[{name:'All stories',items:vis}];
+  groups.filter(g=>g.items.length).forEach(g=>{
+    const h=document.createElement('h2');h.innerHTML=g.name.replace(/&/g,'&amp;')+' <span class="cnt">'+g.items.length+'</span>';board.appendChild(h);
+    const grid=document.createElement('div');grid.className='upd-grid';
+    g.items.forEach((i,ix)=>{const c=card(i);if(anim)c.style.animationDelay=(ix*40)+'ms';else c.style.animation='none';grid.appendChild(c);});
+    board.appendChild(grid);
+    if(g.reality)board.appendChild($('#realityTpl').content.cloneNode(true));
+  });
+  if(state.group!=='section'&&vis.some(i=>i.sec==='headline')){board.appendChild($('#realityTpl').content.cloneNode(true));}
+}
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2200);}
+
+document.querySelectorAll('#groupSeg button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#groupSeg button').forEach(x=>x.classList.remove('on'));b.classList.add('on');state.group=b.dataset.g;render();});
+$('#q').addEventListener('input',e=>{state.q=e.target.value.trim();render(false);});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==$('#q')){e.preventDefault();$('#q').focus();}});
+$('#reset').onclick=()=>{state.secs.clear();state.kinds.clear();state.q='';$('#q').value='';syncChips();render();toast('All 16 stories are back');};
+$('#shuffle').onclick=()=>{
+  let pool=ITEMS.filter(match).filter(i=>!state.read.has(i.n));
+  if(!pool.length){state.secs.clear();state.kinds.clear();state.q='';$('#q').value='';syncChips();render();pool=ITEMS.filter(i=>!state.read.has(i.n));}
+  if(!pool.length){toast('You have read everything. Nice work.');return;}
+  const pick=pool[Math.floor(Math.random()*pool.length)];
+  const el=document.getElementById('c'+pick.n);
+  el.scrollIntoView({behavior:'smooth',block:'center'});
+  el.classList.remove('spot');void el.offsetWidth;el.classList.add('spot');
+  toast('Story '+pick.n+': '+pick.title);
+};
+document.getElementById('theme').onclick=()=>{const r=document.documentElement;const cur=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');const nx=cur==='dark'?'light':'dark';r.setAttribute('data-theme',nx);try{localStorage.setItem('theme',nx);}catch(_){}};
+buildChips();render();
+</script>
+</body>
+</html>
